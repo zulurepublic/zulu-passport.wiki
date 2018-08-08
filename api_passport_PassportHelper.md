@@ -1,0 +1,6 @@
+---
+id: passport_PassportHelper
+title: PassportHelper
+---
+
+<div class="contract-doc"><div class="contract"><h2 class="contract-header"><span class="contract-kind">contract</span> PassportHelper</h2><p class="description">Contract for the Zulu Passport implementing Interface.</p><div class="source">Source: <a href="git+https://github.com/zulurepublic/zulu-passport/blob/v1.0.0/contracts/passport/PassportHelper.sol" target="_blank">passport/PassportHelper.sol</a></div><div class="author">Author: Timo Hedke - &lt;timo@zulurepublic.io&gt;</div></div><div class="index"><h2>Index</h2><ul><li><a href="passport_PassportHelper.html#addressToBytes32">addressToBytes32</a></li></ul></div><div class="reference"><h2>Reference</h2><div class="functions"><h3>Functions</h3><ul><li><div class="item function"><span id="addressToBytes32" class="anchor-marker"></span><h4 class="name">addressToBytes32</h4><div class="body"><code class="signature">function <strong>addressToBytes32</strong><span>(address _key) </span><span>public </span><span>pure </span><span>returns  (bytes32) </span></code><hr/><dl><dt><span class="label-parameters">Parameters:</span></dt><dd><div><code>_key</code> - address</div></dd><dt><span class="label-return">Returns:</span></dt><dd>bytes32</dd></dl></div></div></li></ul></div></div></div>
